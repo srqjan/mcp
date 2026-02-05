@@ -46,7 +46,7 @@ devices:
         username: srdjanmi
         password: Lostnow1104!
       enable:
-        password: cisco
+        password: ciscoss
     connections:
       cli:
         protocol: ssh
@@ -68,7 +68,7 @@ devices:
     connections:
       cli:
         protocol: ssh
-        ip: 10.10.20.174
+        ip: 172.27.22.1
         port: 22
         arguments:
           connection_timeout: 360
